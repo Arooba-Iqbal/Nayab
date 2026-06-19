@@ -74,7 +74,7 @@ export default function App() {
               <div className="page-container py-14 max-w-3xl">
                 <h1 className="font-serif text-4xl mb-8">Privacy Policy</h1>
                 <div className="prose text-sm text-gray-600 space-y-4">
-                  <p>Nishat Mills Limited is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you use our website or services.</p>
+                  <p>Nayab Fashion House is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you use our website or services.</p>
                   <h3 className="font-serif text-xl text-charcoal">Information We Collect</h3>
                   <p>We collect information you provide directly to us, including name, email address, phone number, shipping address, and payment information when placing an order.</p>
                   <h3 className="font-serif text-xl text-charcoal">How We Use Your Information</h3>
@@ -82,7 +82,7 @@ export default function App() {
                   <h3 className="font-serif text-xl text-charcoal">Data Security</h3>
                   <p>We implement industry-standard security measures including SSL encryption to protect your personal and payment information.</p>
                   <h3 className="font-serif text-xl text-charcoal">Contact Us</h3>
-                  <p>For privacy concerns, contact us at nishatonline@nishatmills.com</p>
+                  <p>For privacy concerns, contact us at hello@nayab.pk</p>
                 </div>
               </div>
             } />
@@ -90,7 +90,7 @@ export default function App() {
               <div className="page-container py-14 max-w-3xl">
                 <h1 className="font-serif text-4xl mb-8">Terms of Service</h1>
                 <div className="text-sm text-gray-600 space-y-4">
-                  <p>By using the Nishat online store, you agree to these Terms of Service. Please read them carefully.</p>
+                  <p>By using the NAYAB online store, you agree to these Terms of Service. Please read them carefully.</p>
                   <h3 className="font-serif text-xl text-charcoal">Use of Website</h3>
                   <p>You may use this website for lawful purposes only. Unauthorized use may give rise to a claim for damages and/or a criminal offense.</p>
                   <h3 className="font-serif text-xl text-charcoal">Product Information</h3>

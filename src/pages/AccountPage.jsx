@@ -54,7 +54,7 @@ export default function AccountPage() {
     <div className="page-container py-14 max-w-md">
       <div className="text-center mb-8">
         <h1 className="font-serif text-3xl text-charcoal mb-2">{isLogin ? 'Sign In' : 'Create Account'}</h1>
-        <p className="text-gray-500 text-sm">{isLogin ? 'Welcome back to Nishat' : 'Join the Nishat family'}</p>
+        <p className="text-gray-500 text-sm">{isLogin ? 'Welcome back to NAYAB' : 'Join the NAYAB family'}</p>
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-4">

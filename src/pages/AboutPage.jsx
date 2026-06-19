@@ -5,11 +5,11 @@ export default function AboutPage() {
     <div>
       {/* Hero */}
       <div className="relative h-72 overflow-hidden">
-        <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1600&q=80" alt="About Nishat" className="w-full h-full object-cover" />
+        <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1600&q=80" alt="About Nayab" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
           <div className="text-center text-white">
             <p className="text-gold-300 text-xs tracking-[0.4em] uppercase mb-3">Our Story</p>
-            <h1 className="font-serif text-5xl font-semibold">About NISHAT</h1>
+            <h1 className="font-serif text-5xl font-semibold">About NAYAB</h1>
           </div>
         </div>
       </div>
@@ -18,12 +18,12 @@ export default function AboutPage() {
       <section className="py-16">
         <div className="page-container max-w-3xl">
           <div className="text-center mb-12">
-            <p className="text-gold-500 text-xs tracking-[0.4em] uppercase mb-3">Est. 1951</p>
-            <h2 className="font-serif text-3xl text-charcoal mb-6">Seven Decades of Pakistani Excellence</h2>
+            <p className="text-gold-500 text-xs tracking-[0.4em] uppercase mb-3">Rare by Design</p>
+            <h2 className="font-serif text-3xl text-charcoal mb-6">A Fashion House Built on Rarity</h2>
             <div className="space-y-4 text-gray-600 text-sm leading-relaxed">
-              <p>Nishat Mills Limited, founded in 1951, stands as one of Pakistan's most diversified and largest conglomerates. From humble beginnings in textile manufacturing, we have evolved into a multi-faceted enterprise with a legacy spanning over seven decades.</p>
-              <p>Our fashion division, Nishat Linen, brings together centuries of craftsmanship with contemporary design sensibilities. Each collection is a celebration of Pakistan's rich textile heritage — from hand-embroidered luxury pret to premium unstitched lawns woven with modern aesthetics.</p>
-              <p>We believe fashion is more than clothing — it's an expression of identity, culture, and artistry. Every thread, every stitch, and every print in our collections tells a story of our homeland's vibrant traditions.</p>
+              <p>NAYAB — meaning "rare" in Urdu — was born from a singular belief: that fashion should feel as exceptional as the woman wearing it. We are a premium Pakistani fashion house dedicated to creating garments that stand apart from the ordinary.</p>
+              <p>Our collections bring together centuries of South Asian craftsmanship with contemporary design sensibilities. Each piece is a celebration of Pakistan's rich textile heritage — from hand-embroidered luxury pret to premium unstitched lawns woven with modern aesthetics.</p>
+              <p>We believe fashion is more than clothing — it's an expression of identity, culture, and artistry. Every thread, every stitch, and every print in our collections tells a story of our homeland's vibrant traditions and our vision for the future.</p>
             </div>
           </div>
 

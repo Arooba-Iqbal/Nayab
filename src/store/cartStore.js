@@ -58,7 +58,7 @@ export const useCartStore = create(
         return get().items.reduce((sum, i) => sum + i.price * i.quantity, 0)
       },
     }),
-    { name: 'nishat-cart' }
+    { name: 'nayab-cart' }
   )
 )
 
@@ -79,6 +79,6 @@ export const useWishlistStore = create(
 
       isWishlisted: (id) => get().items.some(i => i.id === id),
     }),
-    { name: 'nishat-wishlist' }
+    { name: 'nayab-wishlist' }
   )
 )

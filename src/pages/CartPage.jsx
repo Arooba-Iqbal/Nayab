@@ -18,11 +18,11 @@ export default function CartPage() {
 
   const handleCoupon = (e) => {
     e.preventDefault()
-    if (coupon.toUpperCase() === 'NISHAT10') {
+    if (coupon.toUpperCase() === 'NAYAB10') {
       setCouponApplied(true)
       setCouponError('')
     } else {
-      setCouponError('Invalid coupon code. Try NISHAT10')
+      setCouponError('Invalid coupon code. Try NAYAB10')
       setCouponApplied(false)
     }
   }
@@ -133,7 +133,7 @@ export default function CartPage() {
             </div>
             {couponApplied && (
               <div className="flex justify-between text-sm text-green-600">
-                <span>Coupon (NISHAT10)</span>
+                <span>Coupon (NAYAB10)</span>
                 <span>-{formatPrice(discount)}</span>
               </div>
             )}

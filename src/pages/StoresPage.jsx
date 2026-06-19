@@ -15,7 +15,7 @@ export default function StoresPage() {
       <div className="bg-cream py-14 text-center">
         <p className="text-gold-500 text-xs tracking-[0.4em] uppercase mb-3">Nationwide</p>
         <h1 className="font-serif text-4xl text-charcoal mb-3">Store Locator</h1>
-        <p className="text-gray-500 text-sm">Find a Nishat store near you — 200+ locations across Pakistan</p>
+        <p className="text-gray-500 text-sm">Find a NAYAB store near you — 200+ locations across Pakistan</p>
       </div>
 
       <div className="page-container py-14">

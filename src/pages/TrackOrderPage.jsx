@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Search, Package, Truck, CheckCircle, Clock } from 'lucide-react'
 
 const MOCK_ORDER = {
-  id: 'NL-12345678',
+  id: 'NY-12345678',
   date: 'June 15, 2026',
   status: 'in-transit',
   items: [{ name: 'Zara Embroidered 3-Piece', qty: 1, price: 8990 }],
@@ -23,11 +23,11 @@ export default function TrackOrderPage() {
 
   const handleTrack = (e) => {
     e.preventDefault()
-    if (orderId.toUpperCase() === 'NL-12345678') {
+    if (orderId.toUpperCase() === 'NY-12345678') {
       setResult(MOCK_ORDER)
       setError('')
     } else {
-      setError('Order not found. Try NL-12345678 for a demo.')
+      setError('Order not found. Try NY-12345678 for a demo.')
       setResult(null)
     }
   }
@@ -47,7 +47,7 @@ export default function TrackOrderPage() {
             <input
               required
               type="text"
-              placeholder="e.g. NL-12345678"
+              placeholder="e.g. NY-12345678"
               value={orderId}
               onChange={e => setOrderId(e.target.value)}
               className="input-field"

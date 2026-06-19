@@ -48,10 +48,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="font-serif text-2xl font-bold tracking-[0.2em] mb-1">NISHAT</div>
-            <div className="text-[10px] tracking-[0.35em] text-gold-400 uppercase mb-5">Linen & Luxury</div>
+            <div className="font-serif text-2xl font-bold tracking-[0.2em] mb-1">NAYAB</div>
+            <div className="text-[10px] tracking-[0.35em] text-gold-400 uppercase mb-5">Rare by Design</div>
             <p className="text-gray-400 text-sm leading-relaxed mb-6 max-w-xs">
-              Pakistan's premier fashion house, offering timeless elegance through luxury pret, unstitched, and ready-to-wear collections since 1951.
+              Pakistan's premier fashion house — offering rare elegance through luxury pret, unstitched, and ready-to-wear collections for women and men.
             </p>
             <div className="flex gap-4">
               <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 border border-white/20 flex items-center justify-center hover:border-gold-400 hover:text-gold-400 transition-all">
@@ -117,7 +117,7 @@ export default function Footer() {
               </li>
               <li className="flex gap-3 text-sm text-gray-400">
                 <Mail size={15} className="text-gold-400 flex-shrink-0 mt-0.5" />
-                <span>nishatonline@nishatmills.com</span>
+                <span>hello@nayab.pk</span>
               </li>
               <li className="flex gap-3 text-sm text-gray-400">
                 <Clock size={15} className="text-gold-400 flex-shrink-0 mt-0.5" />
@@ -134,7 +134,7 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="border-t border-white/10">
         <div className="page-container py-5 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-gray-500">© 2026 Nishat Mills Ltd. All rights reserved.</p>
+          <p className="text-xs text-gray-500">© 2026 Nayab Fashion House. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <Link to="/privacy-policy" className="text-xs text-gray-500 hover:text-white transition-colors">Privacy Policy</Link>
             <Link to="/terms" className="text-xs text-gray-500 hover:text-white transition-colors">Terms of Service</Link>

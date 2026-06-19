@@ -25,7 +25,7 @@ export default function ReturnsPage() {
             {
               title: 'How to Initiate a Return',
               content: [
-                '1. Contact our support team at nishatonline@nishatmills.com or call +92 42 111 647 428',
+                '1. Contact our support team at hello@nayab.pk or call +92 42 111 647 428',
                 '2. Provide your order ID and reason for return',
                 '3. Our team will arrange a pickup from your address within 2–3 business days',
                 '4. Once received and quality-checked, your refund or exchange will be processed',

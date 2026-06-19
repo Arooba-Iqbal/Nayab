@@ -137,10 +137,10 @@ export default function Header() {
             {/* Logo */}
             <Link to="/" className="flex-shrink-0">
               <div className="font-serif text-2xl md:text-3xl font-bold tracking-[0.2em] text-charcoal">
-                NISHAT
+                NAYAB
               </div>
               <div className="text-[9px] tracking-[0.35em] text-gold-500 uppercase -mt-1 text-center">
-                Linen & Luxury
+                Rare by Design
               </div>
             </Link>
 
@@ -277,7 +277,7 @@ export default function Header() {
         <div className="fixed inset-0 z-[60] flex">
           <div className="bg-white w-80 h-full overflow-y-auto shadow-2xl flex flex-col">
             <div className="flex items-center justify-between p-4 border-b">
-              <span className="font-serif text-xl font-bold">NISHAT</span>
+              <span className="font-serif text-xl font-bold">NAYAB</span>
               <button onClick={() => setMobileOpen(false)}><X size={22} /></button>
             </div>
             <nav className="flex-1 py-4">

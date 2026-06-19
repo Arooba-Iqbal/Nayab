@@ -74,7 +74,7 @@ export default function CheckoutPage() {
   const [step, setStep] = useState(0)
   const [processing, setProcessing] = useState(false)
   const [orderPlaced, setOrderPlaced] = useState(false)
-  const [orderId] = useState(() => `NL-${Date.now().toString().slice(-8)}`)
+  const [orderId] = useState(() => `NY-${Date.now().toString().slice(-8)}`)
 
   const [info, setInfo] = useState({ email: '', firstName: '', lastName: '', phone: '' })
   const [shipping, setShippingInfo] = useState({ address: '', city: '', province: '', postal: '' })
@@ -157,7 +157,7 @@ export default function CheckoutPage() {
         {/* Form */}
         <div className="flex-1">
           <div className="flex items-center justify-between mb-6">
-            <div className="font-serif text-2xl font-bold tracking-[0.15em]">NISHAT</div>
+            <div className="font-serif text-2xl font-bold tracking-[0.15em]">NAYAB</div>
             <div className="flex items-center gap-1.5 text-xs text-gray-500">
               <Lock size={12} /> Secure Checkout
             </div>

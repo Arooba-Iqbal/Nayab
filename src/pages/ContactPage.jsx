@@ -26,7 +26,7 @@ export default function ContactPage() {
           <div className="space-y-6">
             {[
               { icon: Phone, title: 'Call Us', lines: ['+92 42 111 647 428', 'Mon–Sat: 9AM–10PM', 'Sun: 2PM–10PM'] },
-              { icon: Mail, title: 'Email Us', lines: ['nishatonline@nishatmills.com', 'We reply within 24 hours'] },
+              { icon: Mail, title: 'Email Us', lines: ['hello@nayab.pk', 'We reply within 24 hours'] },
               { icon: MapPin, title: 'Head Office', lines: ['21 Km Ferozpur Road', 'Lahore, Pakistan'] },
               { icon: MessageSquare, title: 'Live Chat', lines: ['Available 24/7', 'Click the chat icon below'] },
             ].map(({ icon: Icon, title, lines }) => (
